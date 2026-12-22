@@ -489,6 +489,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "availability": MessageLookupByLibrary.simpleMessage("دسترسی"),
     "back": MessageLookupByLibrary.simpleMessage("بازگشت"),
+    "backgroundDownload": MessageLookupByLibrary.simpleMessage(
+      "دانلود در پس‌زمینه",
+    ),
     "backgroundWatermark": MessageLookupByLibrary.simpleMessage("نشان کارت"),
     "backup": MessageLookupByLibrary.simpleMessage("پشتیبان‌گیری"),
     "backupAll": MessageLookupByLibrary.simpleMessage(
@@ -753,9 +756,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "dashboard": MessageLookupByLibrary.simpleMessage("داشبورد"),
     "dashboardAverage": m8,
     "dashboardPanel": MessageLookupByLibrary.simpleMessage("داشبورد"),
-    "dashboardPanelHttps": MessageLookupByLibrary.simpleMessage(
-      "دسترسی با HTTPS",
-    ),
     "dashboardPanelHttpsDesc": MessageLookupByLibrary.simpleMessage(
       "دسترسی پیش‌فرض به پنل آنلاین رمزگذاری‌شده",
     ),
@@ -863,6 +863,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "نسخه جدیدی پیدا شد",
     ),
     "discovery": MessageLookupByLibrary.simpleMessage("نسخه جدید یافت شد"),
+    "display": MessageLookupByLibrary.simpleMessage("نمایش"),
     "dnsCacheCleared": MessageLookupByLibrary.simpleMessage(
       "کش FakeIP و DNS پاک شد",
     ),
@@ -1080,7 +1081,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "fallbackDesc": MessageLookupByLibrary.simpleMessage(
       "استفاده برای دامنه‌های خارجی",
     ),
-    "fallbackFilter": MessageLookupByLibrary.simpleMessage("فیلتر فالبک"),
     "fast": MessageLookupByLibrary.simpleMessage("سریع"),
     "fcmAndroidTip": MessageLookupByLibrary.simpleMessage(
       " به دلیل محدودیت‌های مجوز سیستم، در Android ممکن است برای نتایج دقیق‌تر لازم باشد گزینه \'میانبر زدن VPN\' را در تنظیمات شبکه غیرفعال کنید",
@@ -1256,6 +1256,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "inbound": MessageLookupByLibrary.simpleMessage("ورودی"),
     "inboundWithUser": m40,
     "infiniteTime": MessageLookupByLibrary.simpleMessage("نامحدود"),
+    "infoGroups": MessageLookupByLibrary.simpleMessage("گروه‌ها"),
+    "infoNodes": MessageLookupByLibrary.simpleMessage("گره‌ها"),
+    "infoRules": MessageLookupByLibrary.simpleMessage("قوانین"),
     "init": MessageLookupByLibrary.simpleMessage("راه‌اندازی اولیه"),
     "injectNode": MessageLookupByLibrary.simpleMessage("تزریق به این پیکربندی"),
     "injectNodeDesc": MessageLookupByLibrary.simpleMessage(
@@ -1964,6 +1967,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "گروه پروکسی فعلی قابل انتخاب نیست",
     ),
     "notUnlocked": MessageLookupByLibrary.simpleMessage("مسدود"),
+    "notification": MessageLookupByLibrary.simpleMessage("اعلان‌ها"),
     "notificationHighPriority": MessageLookupByLibrary.simpleMessage(
       "اولویت بالا",
     ),
@@ -2777,6 +2781,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "startSwitchTonal": MessageLookupByLibrary.simpleMessage("رنگی ملایم"),
     "startTest": MessageLookupByLibrary.simpleMessage("تست تاخیر"),
     "startVpn": MessageLookupByLibrary.simpleMessage("در حال شروع..."),
+    "startup": MessageLookupByLibrary.simpleMessage("راه‌اندازی"),
     "status": MessageLookupByLibrary.simpleMessage("وضعیت"),
     "statusDesc": MessageLookupByLibrary.simpleMessage(
       "در صورت غیرفعال بودن از DNS سیستم استفاده می‌شود",
@@ -3028,9 +3033,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "updateDownloadFailed": MessageLookupByLibrary.simpleMessage(
       "دانلود به‌روزرسانی ناموفق بود",
     ),
-    "updateDownloadStarted": MessageLookupByLibrary.simpleMessage(
-      "دانلود نسخه جدید آغاز شد",
-    ),
     "updateDownloaded": MessageLookupByLibrary.simpleMessage(
       "نسخه جدید دانلود شد",
     ),
@@ -3066,6 +3068,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "اسکریپت هر پروفایل",
     ),
     "useHosts": MessageLookupByLibrary.simpleMessage("استفاده از Hosts"),
+    "useHttpsLink": MessageLookupByLibrary.simpleMessage(
+      "استفاده از لینک HTTPS",
+    ),
     "useSystemHosts": MessageLookupByLibrary.simpleMessage(
       "استفاده از Hosts سیستم",
     ),

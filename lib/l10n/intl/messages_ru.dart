@@ -506,6 +506,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "availability": MessageLookupByLibrary.simpleMessage("Доступно"),
     "back": MessageLookupByLibrary.simpleMessage("Назад"),
+    "backgroundDownload": MessageLookupByLibrary.simpleMessage(
+      "Загрузить в фоне",
+    ),
     "backgroundWatermark": MessageLookupByLibrary.simpleMessage(
       "Значки на карточках",
     ),
@@ -776,9 +779,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "dashboard": MessageLookupByLibrary.simpleMessage("Главная"),
     "dashboardAverage": m8,
     "dashboardPanel": MessageLookupByLibrary.simpleMessage("Панель"),
-    "dashboardPanelHttps": MessageLookupByLibrary.simpleMessage(
-      "Открывать по HTTPS",
-    ),
     "dashboardPanelHttpsDesc": MessageLookupByLibrary.simpleMessage(
       "Открывать зашифрованную онлайн-панель по умолчанию",
     ),
@@ -894,6 +894,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Доступна новая версия",
     ),
     "discovery": MessageLookupByLibrary.simpleMessage("Доступно обновление"),
+    "display": MessageLookupByLibrary.simpleMessage("Отображение"),
     "dnsCacheCleared": MessageLookupByLibrary.simpleMessage(
       "Кэш FakeIP и DNS очищен",
     ),
@@ -1115,9 +1116,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "fallbackDesc": MessageLookupByLibrary.simpleMessage(
       "Обычно используются зарубежные DNS",
     ),
-    "fallbackFilter": MessageLookupByLibrary.simpleMessage(
-      "Фильтр резервного DNS",
-    ),
     "fast": MessageLookupByLibrary.simpleMessage("Быстро"),
     "fcmAndroidTip": MessageLookupByLibrary.simpleMessage(
       " Из-за ограничений системных разрешений на Android может потребоваться отключить \'Разрешить обход VPN\' в настройках сети для более точных результатов",
@@ -1297,6 +1295,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "inbound": MessageLookupByLibrary.simpleMessage("Входящее"),
     "inboundWithUser": m40,
     "infiniteTime": MessageLookupByLibrary.simpleMessage("Бессрочно"),
+    "infoGroups": MessageLookupByLibrary.simpleMessage("Группы"),
+    "infoNodes": MessageLookupByLibrary.simpleMessage("Узлы"),
+    "infoRules": MessageLookupByLibrary.simpleMessage("Правила"),
     "init": MessageLookupByLibrary.simpleMessage("Инициализация"),
     "injectNode": MessageLookupByLibrary.simpleMessage(
       "Внедрить в этот профиль",
@@ -2025,6 +2026,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Невозможно выбрать эту группу прокси",
     ),
     "notUnlocked": MessageLookupByLibrary.simpleMessage("Заблокировано"),
+    "notification": MessageLookupByLibrary.simpleMessage("Уведомления"),
     "notificationHighPriority": MessageLookupByLibrary.simpleMessage(
       "Высокий приоритет",
     ),
@@ -2850,6 +2852,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "startSwitchTonal": MessageLookupByLibrary.simpleMessage("Тональный"),
     "startTest": MessageLookupByLibrary.simpleMessage("Тест задержки"),
     "startVpn": MessageLookupByLibrary.simpleMessage("Запуск VPN"),
+    "startup": MessageLookupByLibrary.simpleMessage("Запуск"),
     "status": MessageLookupByLibrary.simpleMessage("Статус"),
     "statusDesc": MessageLookupByLibrary.simpleMessage(
       "Использовать системный DNS при выключении",
@@ -3123,9 +3126,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "updateDownloadFailed": MessageLookupByLibrary.simpleMessage(
       "Не удалось загрузить обновление",
     ),
-    "updateDownloadStarted": MessageLookupByLibrary.simpleMessage(
-      "Загрузка обновления началась",
-    ),
     "updateDownloaded": MessageLookupByLibrary.simpleMessage(
       "Обновление загружено",
     ),
@@ -3159,6 +3159,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Скрипт для профилей",
     ),
     "useHosts": MessageLookupByLibrary.simpleMessage("Использовать hosts"),
+    "useHttpsLink": MessageLookupByLibrary.simpleMessage(
+      "Использовать ссылки HTTPS",
+    ),
     "useSystemHosts": MessageLookupByLibrary.simpleMessage(
       "Использовать системные hosts",
     ),

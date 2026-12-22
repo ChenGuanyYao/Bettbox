@@ -404,6 +404,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "autoUpdateInterval": MessageLookupByLibrary.simpleMessage("自動更新間隔（分鐘）"),
     "availability": MessageLookupByLibrary.simpleMessage("可用率"),
     "back": MessageLookupByLibrary.simpleMessage("返回"),
+    "backgroundDownload": MessageLookupByLibrary.simpleMessage("背景下載"),
     "backgroundWatermark": MessageLookupByLibrary.simpleMessage("卡片浮水印"),
     "backup": MessageLookupByLibrary.simpleMessage("備份"),
     "backupAll": MessageLookupByLibrary.simpleMessage("備份所有資料"),
@@ -590,7 +591,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "dashboard": MessageLookupByLibrary.simpleMessage("首頁"),
     "dashboardAverage": m8,
     "dashboardPanel": MessageLookupByLibrary.simpleMessage("面板"),
-    "dashboardPanelHttps": MessageLookupByLibrary.simpleMessage("使用 HTTPS 存取"),
     "dashboardPanelHttpsDesc": MessageLookupByLibrary.simpleMessage(
       "預設存取加密後的線上面板",
     ),
@@ -656,7 +656,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "disableDelayHistoryTitle": MessageLookupByLibrary.simpleMessage(
       "關閉並刪除記錄？",
     ),
-    "disableQuic": MessageLookupByLibrary.simpleMessage("禁用QUIC"),
+    "disableQuic": MessageLookupByLibrary.simpleMessage("禁用 QUIC"),
     "disableQuicBypassDirect": MessageLookupByLibrary.simpleMessage("繞過直連"),
     "disableQuicBypassDirectDesc": MessageLookupByLibrary.simpleMessage(
       "自動放行網路中的直連 QUIC 流量",
@@ -674,6 +674,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "discoverNewVersion": MessageLookupByLibrary.simpleMessage("發現新版本"),
     "discovery": MessageLookupByLibrary.simpleMessage("發現新版本"),
+    "display": MessageLookupByLibrary.simpleMessage("顯示"),
     "dnsCacheCleared": MessageLookupByLibrary.simpleMessage(
       "已清理 FakeIP 與 DNS 快取",
     ),
@@ -832,12 +833,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "fakeipRangeV6": MessageLookupByLibrary.simpleMessage("FakeIPv6 範圍"),
     "fakeipTtl": MessageLookupByLibrary.simpleMessage("FakeIP 有效時間"),
     "fallback": MessageLookupByLibrary.simpleMessage("Fallback"),
-    "fallbackConcurrent": MessageLookupByLibrary.simpleMessage("Fallback併發"),
+    "fallbackConcurrent": MessageLookupByLibrary.simpleMessage("Fallback 併發"),
     "fallbackConcurrentDesc": MessageLookupByLibrary.simpleMessage(
       "使用預設 DNS 和 Fallback 同步查詢",
     ),
     "fallbackDesc": MessageLookupByLibrary.simpleMessage("一般情況下使用境外 DNS"),
-    "fallbackFilter": MessageLookupByLibrary.simpleMessage("Fallback 過濾"),
     "fast": MessageLookupByLibrary.simpleMessage("快"),
     "fcmAndroidTip": MessageLookupByLibrary.simpleMessage(
       "因系統權限原因，Android 端您可能需要關閉網路中的“允許繞過 VPN”選項，以獲得更加準確的結果",
@@ -967,6 +967,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "inbound": MessageLookupByLibrary.simpleMessage("入站"),
     "inboundWithUser": m40,
     "infiniteTime": MessageLookupByLibrary.simpleMessage("長期有效"),
+    "infoGroups": MessageLookupByLibrary.simpleMessage("代理組"),
+    "infoNodes": MessageLookupByLibrary.simpleMessage("節點"),
+    "infoRules": MessageLookupByLibrary.simpleMessage("規則"),
     "init": MessageLookupByLibrary.simpleMessage("初始化"),
     "injectNode": MessageLookupByLibrary.simpleMessage("注入到此設定"),
     "injectNodeDesc": MessageLookupByLibrary.simpleMessage("非託管或腳本模式下僅目前設定生效"),
@@ -1148,7 +1151,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "joinGroups": MessageLookupByLibrary.simpleMessage("加入代理群組"),
     "just": MessageLookupByLibrary.simpleMessage("剛剛"),
     "keepAliveIntervalDesc": MessageLookupByLibrary.simpleMessage("TCP 保持活動間隔"),
-    "keepDockIcon": MessageLookupByLibrary.simpleMessage("常駐DOCK"),
+    "keepDockIcon": MessageLookupByLibrary.simpleMessage("常駐 DOCK"),
     "keepDockIconDesc": MessageLookupByLibrary.simpleMessage("在 Dock 欄保留應用圖標"),
     "key": MessageLookupByLibrary.simpleMessage("鍵"),
     "lanFirewallTip": MessageLookupByLibrary.simpleMessage(
@@ -1491,6 +1494,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "notRecommended": MessageLookupByLibrary.simpleMessage("不推薦"),
     "notSelectedTip": MessageLookupByLibrary.simpleMessage("目前的代理群組無法選取"),
     "notUnlocked": MessageLookupByLibrary.simpleMessage("未解鎖"),
+    "notification": MessageLookupByLibrary.simpleMessage("通知"),
     "notificationHighPriority": MessageLookupByLibrary.simpleMessage("高優先級"),
     "notificationHighPriorityDesc": MessageLookupByLibrary.simpleMessage(
       "調整目前通知欄為前台高優先級",
@@ -1682,7 +1686,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "process": MessageLookupByLibrary.simpleMessage("進程"),
     "processPath": MessageLookupByLibrary.simpleMessage("處理程序路徑"),
     "profile": MessageLookupByLibrary.simpleMessage("配置"),
-    "profileAndRules": MessageLookupByLibrary.simpleMessage("設定檔規則"),
+    "profileAndRules": MessageLookupByLibrary.simpleMessage("設定檔與規則"),
     "profileAutoUpdateIntervalInvalidValidationDesc":
         MessageLookupByLibrary.simpleMessage("請輸入有效間隔時間格式"),
     "profileAutoUpdateIntervalNullValidationDesc":
@@ -2086,6 +2090,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "startSwitchTonal": MessageLookupByLibrary.simpleMessage("淡色"),
     "startTest": MessageLookupByLibrary.simpleMessage("延遲測試"),
     "startVpn": MessageLookupByLibrary.simpleMessage("正在啟動"),
+    "startup": MessageLookupByLibrary.simpleMessage("啟動"),
     "status": MessageLookupByLibrary.simpleMessage("狀態"),
     "statusDesc": MessageLookupByLibrary.simpleMessage("關閉後將使用系統 DNS"),
     "stop": MessageLookupByLibrary.simpleMessage("停止"),
@@ -2267,7 +2272,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "unpin": MessageLookupByLibrary.simpleMessage("取消置頂"),
     "update": MessageLookupByLibrary.simpleMessage("更新"),
     "updateDownloadFailed": MessageLookupByLibrary.simpleMessage("更新下載失敗"),
-    "updateDownloadStarted": MessageLookupByLibrary.simpleMessage("開始下載新版本"),
     "updateDownloaded": MessageLookupByLibrary.simpleMessage("新版本已下載完成"),
     "updateDownloading": MessageLookupByLibrary.simpleMessage("新版本正在下載中"),
     "updateInstallFailed": MessageLookupByLibrary.simpleMessage("更新安裝失敗"),
@@ -2289,6 +2293,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "useCustomUa": MessageLookupByLibrary.simpleMessage("使用指定 UA"),
     "useGlobalScriptOverride": MessageLookupByLibrary.simpleMessage("按配置指定腳本"),
     "useHosts": MessageLookupByLibrary.simpleMessage("使用 Hosts"),
+    "useHttpsLink": MessageLookupByLibrary.simpleMessage("使用 HTTPS 連結"),
     "useSystemHosts": MessageLookupByLibrary.simpleMessage("使用系統 Hosts"),
     "userAuth": MessageLookupByLibrary.simpleMessage("用戶驗證"),
     "userAuthEmpty": MessageLookupByLibrary.simpleMessage("未設定驗證用戶，局域網連線無需憑據"),

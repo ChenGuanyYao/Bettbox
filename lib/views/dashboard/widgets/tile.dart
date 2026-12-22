@@ -14,6 +14,7 @@ import 'memory_info.dart';
 import 'network_detection.dart';
 import 'network_speed.dart';
 import 'profile_info.dart';
+import 'providers_info.dart';
 import 'start_button.dart';
 import 'toolbox_shortcut.dart';
 import 'traffic_usage.dart';
@@ -47,6 +48,7 @@ Widget buildDashboardTile(DashboardTile tile) {
     DashboardWidget.intranetIp => IntranetIP(size: size),
     DashboardWidget.memoryInfo => MemoryInfo(size: size),
     DashboardWidget.connectionsCount => ConnectionsCount(size: size),
+    DashboardWidget.providersInfo => ProvidersInfo(size: size),
     DashboardWidget.startButton => StartButton(size: size),
     DashboardWidget.toolboxShortcut => ToolboxShortcut(size: size),
     _ => widget.widget.child,
@@ -132,6 +134,28 @@ class DashboardDecor extends ConsumerWidget {
   }
 }
 
+class DashboardMarkPadding extends ConsumerWidget {
+  final EdgeInsets padding;
+  final Widget child;
+
+  const DashboardMarkPadding({
+    super.key,
+    required this.padding,
+    required this.child,
+  });
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final visible = ref.watch(
+      appSettingProvider.select((state) => state.dashboardWatermark),
+    );
+    return Padding(
+      padding: visible ? padding.copyWith(right: 72) : padding,
+      child: child,
+    );
+  }
+}
+
 class DashboardTileCard extends StatelessWidget {
   final DashboardTileSize size;
   final Info info;
@@ -187,6 +211,15 @@ class DashboardTileCard extends StatelessWidget {
     );
   }
 }
+
+Color dashboardBlockColor(ColorScheme colorScheme) =>
+    colorScheme.onSurface.withValues(
+      alpha: colorScheme.brightness == Brightness.light ? 0.04 : 0.06,
+    );
+
+const dashboardBlockShape = RoundedSuperellipseBorder(
+  borderRadius: BorderRadius.all(Radius.circular(12)),
+);
 
 class DashboardCapsules extends StatelessWidget {
   final List<double> values;

@@ -492,6 +492,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "availability": MessageLookupByLibrary.simpleMessage("Availability"),
     "back": MessageLookupByLibrary.simpleMessage("Back"),
+    "backgroundDownload": MessageLookupByLibrary.simpleMessage(
+      "Download in Background",
+    ),
     "backgroundWatermark": MessageLookupByLibrary.simpleMessage(
       "Card Watermark",
     ),
@@ -756,7 +759,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "dashboard": MessageLookupByLibrary.simpleMessage("Home"),
     "dashboardAverage": m8,
     "dashboardPanel": MessageLookupByLibrary.simpleMessage("Dashboard"),
-    "dashboardPanelHttps": MessageLookupByLibrary.simpleMessage("Use HTTPS"),
     "dashboardPanelHttpsDesc": MessageLookupByLibrary.simpleMessage(
       "Access the encrypted online panel by default",
     ),
@@ -866,6 +868,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "New Version Available",
     ),
     "discovery": MessageLookupByLibrary.simpleMessage("New Version Found"),
+    "display": MessageLookupByLibrary.simpleMessage("Display"),
     "dnsCacheCleared": MessageLookupByLibrary.simpleMessage(
       "FakeIP and DNS cache cleared",
     ),
@@ -1085,7 +1088,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "fallbackDesc": MessageLookupByLibrary.simpleMessage(
       "Usually offshore DNS",
     ),
-    "fallbackFilter": MessageLookupByLibrary.simpleMessage("Fallback Filter"),
     "fast": MessageLookupByLibrary.simpleMessage("Fast"),
     "fcmAndroidTip": MessageLookupByLibrary.simpleMessage(
       " Due to system permission reasons, on Android you may need to disable \"Allow bypass VPN\" in network settings to get more accurate results",
@@ -1255,6 +1257,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "inbound": MessageLookupByLibrary.simpleMessage("Inbound"),
     "inboundWithUser": m40,
     "infiniteTime": MessageLookupByLibrary.simpleMessage("Never Expires"),
+    "infoGroups": MessageLookupByLibrary.simpleMessage("Groups"),
+    "infoNodes": MessageLookupByLibrary.simpleMessage("Nodes"),
+    "infoRules": MessageLookupByLibrary.simpleMessage("Rules"),
     "init": MessageLookupByLibrary.simpleMessage("Init"),
     "injectNode": MessageLookupByLibrary.simpleMessage(
       "Inject into this profile",
@@ -1949,6 +1954,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Current proxy group cannot be selected.",
     ),
     "notUnlocked": MessageLookupByLibrary.simpleMessage("Not Unlocked"),
+    "notification": MessageLookupByLibrary.simpleMessage("Notifications"),
     "notificationHighPriority": MessageLookupByLibrary.simpleMessage(
       "High Priority",
     ),
@@ -2748,6 +2754,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "startSwitchTonal": MessageLookupByLibrary.simpleMessage("Tonal"),
     "startTest": MessageLookupByLibrary.simpleMessage("Delay Test"),
     "startVpn": MessageLookupByLibrary.simpleMessage("Starting..."),
+    "startup": MessageLookupByLibrary.simpleMessage("Startup"),
     "status": MessageLookupByLibrary.simpleMessage("Status"),
     "statusDesc": MessageLookupByLibrary.simpleMessage(
       "Uses system DNS when disabled",
@@ -2993,9 +3000,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "updateDownloadFailed": MessageLookupByLibrary.simpleMessage(
       "Update download failed",
     ),
-    "updateDownloadStarted": MessageLookupByLibrary.simpleMessage(
-      "Update download started",
-    ),
     "updateDownloaded": MessageLookupByLibrary.simpleMessage(
       "Update downloaded",
     ),
@@ -3027,6 +3031,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Script per Profile",
     ),
     "useHosts": MessageLookupByLibrary.simpleMessage("Use Hosts"),
+    "useHttpsLink": MessageLookupByLibrary.simpleMessage("Use HTTPS links"),
     "useSystemHosts": MessageLookupByLibrary.simpleMessage("Use System Hosts"),
     "userAuth": MessageLookupByLibrary.simpleMessage("User Authentication"),
     "userAuthEmpty": MessageLookupByLibrary.simpleMessage(

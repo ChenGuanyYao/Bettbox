@@ -430,6 +430,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "autoUpdateInterval": MessageLookupByLibrary.simpleMessage("自動更新間隔（分）"),
     "availability": MessageLookupByLibrary.simpleMessage("可用率"),
     "back": MessageLookupByLibrary.simpleMessage("戻る"),
+    "backgroundDownload": MessageLookupByLibrary.simpleMessage(
+      "バックグラウンドでダウンロード",
+    ),
     "backgroundWatermark": MessageLookupByLibrary.simpleMessage("カードウォーターマーク"),
     "backup": MessageLookupByLibrary.simpleMessage("バックアップ"),
     "backupAll": MessageLookupByLibrary.simpleMessage("すべてのデータをバックアップ"),
@@ -644,7 +647,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "dashboard": MessageLookupByLibrary.simpleMessage("ホーム"),
     "dashboardAverage": m8,
     "dashboardPanel": MessageLookupByLibrary.simpleMessage("ダッシュボード"),
-    "dashboardPanelHttps": MessageLookupByLibrary.simpleMessage("HTTPS でアクセス"),
     "dashboardPanelHttpsDesc": MessageLookupByLibrary.simpleMessage(
       "デフォルトで暗号化されたオンラインパネルにアクセス",
     ),
@@ -734,6 +736,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "新しいバージョンが見つかりました",
     ),
     "discovery": MessageLookupByLibrary.simpleMessage("新バージョン検出"),
+    "display": MessageLookupByLibrary.simpleMessage("表示"),
     "dnsCacheCleared": MessageLookupByLibrary.simpleMessage(
       "FakeIP と DNS キャッシュを消去しました",
     ),
@@ -911,7 +914,6 @@ class MessageLookup extends MessageLookupByLibrary {
       "デフォルトDNSとフォールバックDNSを同時に照会",
     ),
     "fallbackDesc": MessageLookupByLibrary.simpleMessage("主に海外ドメインの解決に使用"),
-    "fallbackFilter": MessageLookupByLibrary.simpleMessage("フォールバックフィルター"),
     "fast": MessageLookupByLibrary.simpleMessage("速い"),
     "fcmAndroidTip": MessageLookupByLibrary.simpleMessage(
       "システム権限の都合上、Android ではより正確な結果を得るため、ネットワーク設定の「VPNの迂回を許可」をオフにする必要がある場合があります",
@@ -1055,6 +1057,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "inbound": MessageLookupByLibrary.simpleMessage("インバウンド"),
     "inboundWithUser": m40,
     "infiniteTime": MessageLookupByLibrary.simpleMessage("無期限"),
+    "infoGroups": MessageLookupByLibrary.simpleMessage("グループ"),
+    "infoNodes": MessageLookupByLibrary.simpleMessage("ノード"),
+    "infoRules": MessageLookupByLibrary.simpleMessage("ルール"),
     "init": MessageLookupByLibrary.simpleMessage("初期化"),
     "injectNode": MessageLookupByLibrary.simpleMessage("この設定に注入"),
     "injectNodeDesc": MessageLookupByLibrary.simpleMessage(
@@ -1643,6 +1648,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "notRecommended": MessageLookupByLibrary.simpleMessage("非推奨"),
     "notSelectedTip": MessageLookupByLibrary.simpleMessage("選択できないプロキシグループです"),
     "notUnlocked": MessageLookupByLibrary.simpleMessage("未解除"),
+    "notification": MessageLookupByLibrary.simpleMessage("通知"),
     "notificationHighPriority": MessageLookupByLibrary.simpleMessage("高優先度"),
     "notificationHighPriorityDesc": MessageLookupByLibrary.simpleMessage(
       "通知を高優先度（フォアグラウンド）に設定",
@@ -2310,6 +2316,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "startSwitchTonal": MessageLookupByLibrary.simpleMessage("淡色"),
     "startTest": MessageLookupByLibrary.simpleMessage("レイテンシテスト"),
     "startVpn": MessageLookupByLibrary.simpleMessage("起動中..."),
+    "startup": MessageLookupByLibrary.simpleMessage("起動"),
     "status": MessageLookupByLibrary.simpleMessage("ステータス"),
     "statusDesc": MessageLookupByLibrary.simpleMessage("オフにするとシステムDNSを使用します"),
     "stop": MessageLookupByLibrary.simpleMessage("停止"),
@@ -2525,9 +2532,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "updateDownloadFailed": MessageLookupByLibrary.simpleMessage(
       "アップデートのダウンロードに失敗しました",
     ),
-    "updateDownloadStarted": MessageLookupByLibrary.simpleMessage(
-      "新バージョンのダウンロードを開始しました",
-    ),
     "updateDownloaded": MessageLookupByLibrary.simpleMessage(
       "新バージョンのダウンロードが完了しました",
     ),
@@ -2557,6 +2561,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "プロファイルごとのスクリプト",
     ),
     "useHosts": MessageLookupByLibrary.simpleMessage("Hostsを使用"),
+    "useHttpsLink": MessageLookupByLibrary.simpleMessage("HTTPS リンクを使用"),
     "useSystemHosts": MessageLookupByLibrary.simpleMessage("システムHostsを使用"),
     "userAuth": MessageLookupByLibrary.simpleMessage("ユーザー認証"),
     "userAuthEmpty": MessageLookupByLibrary.simpleMessage(

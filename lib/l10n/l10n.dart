@@ -1075,11 +1075,11 @@ class AppLocalizations {
     return Intl.message('Install', name: 'install', desc: '', args: []);
   }
 
-  /// `Update download started`
-  String get updateDownloadStarted {
+  /// `Download in Background`
+  String get backgroundDownload {
     return Intl.message(
-      'Update download started',
-      name: 'updateDownloadStarted',
+      'Download in Background',
+      name: 'backgroundDownload',
       desc: '',
       args: [],
     );
@@ -4310,16 +4310,6 @@ class AppLocalizations {
     );
   }
 
-  /// `Fallback Filter`
-  String get fallbackFilter {
-    return Intl.message(
-      'Fallback Filter',
-      name: 'fallbackFilter',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Node Private DNS`
   String get nodeDns {
     return Intl.message(
@@ -6415,11 +6405,11 @@ class AppLocalizations {
     );
   }
 
-  /// `Use HTTPS`
-  String get dashboardPanelHttps {
+  /// `Use HTTPS links`
+  String get useHttpsLink {
     return Intl.message(
-      'Use HTTPS',
-      name: 'dashboardPanelHttps',
+      'Use HTTPS links',
+      name: 'useHttpsLink',
       desc: '',
       args: [],
     );
@@ -13797,6 +13787,41 @@ class AppLocalizations {
   /// `Turn on`
   String get enable {
     return Intl.message('Turn on', name: 'enable', desc: '', args: []);
+  }
+
+  /// `Startup`
+  String get startup {
+    return Intl.message('Startup', name: 'startup', desc: '', args: []);
+  }
+
+  /// `Display`
+  String get display {
+    return Intl.message('Display', name: 'display', desc: '', args: []);
+  }
+
+  /// `Notifications`
+  String get notification {
+    return Intl.message(
+      'Notifications',
+      name: 'notification',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Nodes`
+  String get infoNodes {
+    return Intl.message('Nodes', name: 'infoNodes', desc: '', args: []);
+  }
+
+  /// `Groups`
+  String get infoGroups {
+    return Intl.message('Groups', name: 'infoGroups', desc: '', args: []);
+  }
+
+  /// `Rules`
+  String get infoRules {
+    return Intl.message('Rules', name: 'infoRules', desc: '', args: []);
   }
 }
 
