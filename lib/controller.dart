@@ -31,7 +31,11 @@ import 'package:wakelock_plus/wakelock_plus.dart';
 import 'package:yaml/yaml.dart';
 
 import 'common/archive.dart'
-    show BackupPasswordException, decodeBackupArchive, restoreBackupFiles;
+    show
+        BackupPasswordException,
+        createRestoreStaging,
+        decodeBackupArchive,
+        restoreBackupFiles;
 import 'common/common.dart';
 import 'common/dav_client.dart';
 import 'common/profile_recovery.dart';
@@ -112,6 +116,10 @@ class AppController {
   Future<void>? _initCoreFuture;
 
   AppController(this.context, WidgetRef ref) : _ref = ref;
+
+  bool get shouldCorePushForeground =>
+      !globalState.backgroundMode.value ||
+      (system.isDesktop && _ref.read(vpnSettingProvider).trayEnhancement);
 
   bool get _closeConnectionsOnSwitch => system.isAndroid
       ? _ref.read(vpnSettingProvider).quickResponse
@@ -698,6 +706,7 @@ class AppController {
         if (!isInit) {
           await clashCore.init();
           await clashCore.setState(globalState.getCoreState());
+          clashCore.setForeground(shouldCorePushForeground);
         }
       } finally {
         _initCoreFuture = null;

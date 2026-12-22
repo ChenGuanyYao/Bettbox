@@ -11984,6 +11984,56 @@ class AppLocalizations {
     );
   }
 
+  /// `Please import using standard share links or YAML`
+  String get nodeImportFullConfig {
+    return Intl.message(
+      'Please import using standard share links or YAML',
+      name: 'nodeImportFullConfig',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please import regular subscription links on the Profiles page`
+  String get nodeImportSubscriptionUrl {
+    return Intl.message(
+      'Please import regular subscription links on the Profiles page',
+      name: 'nodeImportSubscriptionUrl',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please import using a standard URI share link`
+  String get nodeImportInnerFormat {
+    return Intl.message(
+      'Please import using a standard URI share link',
+      name: 'nodeImportInnerFormat',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `{scheme}:// links aren't supported yet`
+  String nodeImportUnsupportedScheme(Object scheme) {
+    return Intl.message(
+      '$scheme:// links aren\'t supported yet',
+      name: 'nodeImportUnsupportedScheme',
+      desc: '',
+      args: [scheme],
+    );
+  }
+
+  /// `{name} isn't supported by the current core`
+  String nodeImportUnsupportedTransport(Object name) {
+    return Intl.message(
+      '$name isn\'t supported by the current core',
+      name: 'nodeImportUnsupportedTransport',
+      desc: '',
+      args: [name],
+    );
+  }
+
   /// `Add from the clipboard, a QR code, a file or manual input, or register WARP`
   String get addNodeDesc {
     return Intl.message(
@@ -12652,6 +12702,18 @@ class AppLocalizations {
       name: 'overlayRulesExist',
       desc: '',
       args: [],
+    );
+  }
+
+  /// `{count, plural, one{Also remove {count} associated routing rule} other{Also remove {count} associated routing rules}}`
+  String deleteNodeRulesTip(num count) {
+    return Intl.plural(
+      count,
+      one: 'Also remove $count associated routing rule',
+      other: 'Also remove $count associated routing rules',
+      name: 'deleteNodeRulesTip',
+      desc: '',
+      args: [count],
     );
   }
 
